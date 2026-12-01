@@ -1,3 +1,9 @@
+20261201-00
+- update to 43276866f7fd98951943de8110351b317e382f82
+  https://github.com/openwrt/openwrt/compare/cdc3827a7b...43276866f7
+- [cherrypick] #26893: update to kernel 6.18.66 (security and bug fixes)
+- [upstream] odhcpd update (security fixes)
+
 20261127-00
 - update to cdc3827a7bcd844e920772fa4f368deb894c78eb
   https://github.com/openwrt/openwrt/compare/ce51f2ff0f...cdc3827a7b
