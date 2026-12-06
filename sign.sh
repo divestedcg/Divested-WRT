@@ -5,7 +5,7 @@
 sign() {
 	checksum=$1;
 	echo "GPG signing $checksum";
-	gpg --sign --local-user 6395FC9911EDCD6158712DF7BADFCABDDBF5B694 --clearsign "$checksum";
+	gpg --sign --local-user B1D0FA504DC0D879B4A9DF103769541ACF3E4FF5 --clearsign "$checksum";
 	if [ "$?" -eq "0" ]; then
 		mv -f "$checksum.asc" "$checksum";
 	fi;
