@@ -1,3 +1,11 @@
+20261210-00
+- update to 4da3c160d8ebc933fbe6658bb1297ff31e23f436
+  https://github.com/openwrt/openwrt/compare/43276866f7...4da3c160d8
+- [cherrypick] #27252: update to kernel 6.18.67 (security and bug fixes)
+- [upstream] many security fixes
+- note: there is a new signing key due to recent advancements
+  verification: https://divested.dev/pages/blog-2026-12-06-new_keys
+
 20261201-00
 - update to 43276866f7fd98951943de8110351b317e382f82
   https://github.com/openwrt/openwrt/compare/cdc3827a7b...43276866f7
