@@ -1,3 +1,9 @@
+20261215-00
+- update to 574a4ebdc3a54551f435ff062c232fe14db06527
+  https://github.com/openwrt/openwrt/compare/6a422c33e1...574a4ebdc3
+- [cherrypick] #27523: update to kernel 6.18.68 (security and bug fixes)
+- [upstream] many security fixes
+
 20261212-00
 - update to 6a422c33e1895fcd7074815bac7bdee74d9f17a1
   https://github.com/openwrt/openwrt/compare/4da3c160d8...6a422c33e1
