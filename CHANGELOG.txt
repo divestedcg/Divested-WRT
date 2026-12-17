@@ -1,3 +1,8 @@
+20261217-00
+- update to 7b2457e9caeb8ec9d79c289e1fac507e88bc7076
+  https://github.com/openwrt/openwrt/compare/574a4ebdc3...7b2457e9ca
+- [upstream] many security fixes
+
 20261215-00
 - update to 574a4ebdc3a54551f435ff062c232fe14db06527
   https://github.com/openwrt/openwrt/compare/6a422c33e1...574a4ebdc3
