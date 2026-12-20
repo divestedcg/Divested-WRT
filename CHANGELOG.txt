@@ -1,3 +1,8 @@
+20261220-00
+- update to 2b94d59633273e436927c1903dc46cee815802cd
+  https://github.com/openwrt/openwrt/compare/7b2457e9ca...2b94d59633
+- [cherrypick] #27678: update to kernel 6.18.70 (security and bug fixes)
+
 20261217-00
 - update to 7b2457e9caeb8ec9d79c289e1fac507e88bc7076
   https://github.com/openwrt/openwrt/compare/574a4ebdc3...7b2457e9ca
